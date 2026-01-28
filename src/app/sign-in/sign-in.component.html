@@ -1,0 +1,19 @@
+<form (ngSubmit)="onSubmit()">
+  <div>
+    <label>Username:</label>
+    <input type="email" name="Email" [(ngModel)]="Email" />
+  </div>
+  <div>
+    <label>Password:</label>
+    <input type="password" name="Password" [(ngModel)]="Password" />
+  </div>
+  <div>
+    <input type="submit" name="Submit" value="Submit" />
+  </div>
+</form>
+
+<!-- 🔗 Add this -->
+<p style="margin-top:10px;">
+  Don’t have an account?
+  <a href="http://localhost:4200/CreateAccount">Create one</a>
+</p>

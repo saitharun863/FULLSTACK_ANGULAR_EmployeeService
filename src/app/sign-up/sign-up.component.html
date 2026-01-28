@@ -1,0 +1,25 @@
+<form [formGroup]="grp" (ngSubmit)="onSubmit()">
+  <div>
+    <label>Name:</label>
+    <input type="text" formControlName="Name">
+  </div>
+  <div>
+    <label>Age:</label>
+    <input type="number" formControlName="Age">
+  </div>
+  <div>
+    <label>Email:</label>
+    <input type="email" formControlName="Email">
+  </div>
+  <div>
+    <label>Password:</label>
+    <input type="password" formControlName="Password">
+  </div>
+  <button type="submit" [disabled]="grp.invalid">Register</button>
+</form>
+
+<!-- 🔗 Add this -->
+<p style="margin-top:10px;">
+  Already have an account?
+  <a href="http://localhost:4200/Login">Login</a>
+</p>

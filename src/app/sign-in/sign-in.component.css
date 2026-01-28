@@ -1,0 +1,105 @@
+/* --- Card-style form container --- */
+form {
+  max-width: 420px;
+  margin: 40px auto 12px;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;       /* light gray */
+  border-radius: 12px;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial;
+  color: #111827;                   /* slate-900 */
+}
+
+/* Field rows (your <div> wrappers) */
+form > div {
+  margin-bottom: 14px;
+}
+
+/* Labels */
+form label {
+  display: inline-block;
+  font-weight: 600;
+  color: #0f172a;                   /* slate-900 */
+  margin-bottom: 6px;
+}
+
+/* Inputs */
+form input[type="email"],
+form input[type="password"] {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 14px;
+  border: 1px solid #cfd3db;        /* input border */
+  border-radius: 8px;
+  background: #fff;
+  outline: none;
+  transition: border-color .15s ease, box-shadow .15s ease, background-color .15s ease;
+  box-sizing: border-box;
+}
+
+/* Focus ring */
+form input[type="email"]:focus,
+form input[type="password"]:focus {
+  border-color: #4f46e5;            /* indigo-600 */
+  box-shadow: 0 0 0 3px rgba(79,70,229,0.20);
+}
+
+/* Submit button */
+form input[type="submit"] {
+  width: 100%;
+  padding: 12px 14px;
+  font-weight: 700;
+  font-size: 15px;
+  color: #fff;
+  background: #4f46e5;              /* indigo-600 */
+  border: 1px solid #4f46e5;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color .15s ease, border-color .15s ease, opacity .15s ease, transform .05s ease;
+}
+
+/* Hover/active/disabled states (in case you disable submit) */
+form input[type="submit"]:hover {
+  background: #4338ca;              /* indigo-700 */
+  border-color: #4338ca;
+}
+form input[type="submit"]:active {
+  transform: translateY(0.5px);
+}
+form input[type="submit"][disabled] {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* Angular (template-driven) validation visuals */
+input.ng-touched.ng-invalid,
+input.ng-dirty.ng-invalid {
+  border-color: #ef4444;            /* red-500 */
+  background: #fff6f6;
+}
+input.ng-touched.ng-invalid:focus,
+input.ng-dirty.ng-invalid:focus {
+  box-shadow: 0 0 0 3px rgba(239,68,68,0.20);
+}
+
+/* Paragraph below the form (Create Account link area) */
+p {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 0 4px;
+  font-size: 13px;
+  color: #6b7280;                   /* muted gray */
+  text-align: center;
+}
+
+/* The router link itself */
+p a[routerLink] {
+  color: #4f46e5;                   /* indigo */
+  text-decoration: none;
+  font-weight: 600;
+  margin-left: 4px;
+}
+p a[routerLink]:hover {
+  text-decoration: underline;
+}
